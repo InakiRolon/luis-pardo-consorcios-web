@@ -1,0 +1,7 @@
+# Sistema / dependencias
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel
